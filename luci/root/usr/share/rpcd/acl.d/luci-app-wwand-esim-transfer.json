@@ -8,14 +8,20 @@
 					"modem_plugin_status",
 					"modem_esim_profiles"
 				]
-			}
+			},
+			"wwand-plugin": [
+				"esim_transfer"
+			]
 		},
 		"write": {
 			"ubus": {
 				"wwand": [
 					"modem_plugin"
 				]
-			}
+			},
+			"wwand-plugin": [
+				"esim_transfer"
+			]
 		}
 	}
 }
